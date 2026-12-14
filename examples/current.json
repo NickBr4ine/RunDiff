@@ -1,0 +1,11 @@
+[
+  {"name": "checkout / apply coupon", "status": "failed"},
+  {"name": "checkout / update quantity", "status": "passed"},
+  {"name": "catalog / search by category", "status": "passed"},
+  {"name": "account / reset password", "status": "failed"},
+  {"name": "account / update address", "status": "passed"},
+  {"name": "orders / cancel shipment", "status": "failed"},
+  {"name": "checkout / saved payment", "status": "passed"},
+  {"name": "orders / download invoice", "status": "passed"},
+  {"name": "catalog / clear filters", "status": "passed"}
+]
